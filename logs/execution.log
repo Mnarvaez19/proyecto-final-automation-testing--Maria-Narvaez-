@@ -1,0 +1,26 @@
+2026-06-27 14:43:03,122 INFO utils.logger - Obteniendo un post
+2026-06-27 14:43:03,755 INFO utils.logger - Obteniendo todos los post
+2026-06-27 14:43:04,388 INFO utils.logger - Creando un Posts
+2026-06-27 14:45:17,341 INFO utils.logger - Obteniendo un post
+2026-06-27 14:45:17,875 INFO utils.logger - Obteniendo todos los post
+2026-06-27 14:45:18,408 INFO utils.logger - Creando un Posts
+2026-06-27 14:54:13,217 INFO utils.logger - Obteniendo un post
+2026-06-27 14:54:13,612 INFO utils.logger - Obteniendo todos los post
+2026-06-27 14:54:14,134 INFO utils.logger - Creando un Posts
+2026-06-27 15:06:14,243 INFO utils.logger - Obteniendo un post
+2026-06-27 15:06:15,317 INFO utils.logger - Obteniendo todos los post
+2026-06-27 15:06:15,668 INFO utils.logger - Creando un Posts
+2026-06-27 15:10:57,694 INFO utils.logger - Obteniendo un post
+2026-06-27 15:10:58,403 INFO utils.logger - Obteniendo todos los post
+2026-06-27 15:10:58,775 INFO utils.logger - Creando un Posts
+2026-06-27 15:10:59,326 INFO utils.logger - Borrando un post
+2026-06-27 15:18:48,589 INFO utils.logger - Obteniendo un post
+2026-06-27 15:18:49,060 INFO utils.logger - Obteniendo todos los post
+2026-06-27 15:18:49,347 INFO utils.logger - Creando un Posts
+2026-06-27 15:18:49,804 INFO utils.logger - Borrando un post
+2026-06-27 15:18:50,233 INFO utils.logger - Intentando obtener un post que no existe
+2026-06-27 15:19:30,088 INFO utils.logger - Obteniendo un post
+2026-06-27 15:19:30,570 INFO utils.logger - Obteniendo todos los post
+2026-06-27 15:19:31,050 INFO utils.logger - Creando un Posts
+2026-06-27 15:19:31,591 INFO utils.logger - Borrando un post
+2026-06-27 15:19:32,106 INFO utils.logger - Intentando obtener un post que no existe

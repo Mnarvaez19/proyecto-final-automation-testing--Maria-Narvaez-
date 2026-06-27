@@ -1,0 +1,8 @@
+pytest
+selenium
+pytest-html
+git
+github
+python 
+webdriver 
+pytest-check
